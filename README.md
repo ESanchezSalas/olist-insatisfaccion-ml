@@ -1,8 +1,10 @@
 # Predicción de clientes insatisfechos en e-commerce (Olist)
 
-Proyecto Integrador ACA 1 - Aprendizaje Automático y Redes Neuronales
-Corporación Unificada Nacional de Educación Superior (CUN), Especialización en Inteligencia Artificial
-Docente: Hamilton Rivera Flor
+**Proyecto Integrador ACA 1 - Aprendizaje Automático y Redes Neuronales**
+
+Corporación Unificada Nacional de Educación Superior (CUN), Especialización en Inteligencia Artificial.
+
+Docente: Hamilton Rivera Flor.
 
 **Integrantes:** Eric Stiven Sánchez Salas, Jairo Emiro Cepeda Neira, Luis Felipe Lozano Esguerra y Esneyder Vanegas Hernández.
 
@@ -14,7 +16,7 @@ Docente: Hamilton Rivera Flor
 
 ## Descripción
 
-En Olist cerca del 12.8 % de los clientes deja una reseña de 1 o 2 estrellas. Con este proyecto buscamos estimar ese riesgo en el momento en que se entrega el pedido, para que el área de CRM pueda contactar primero a los clientes con más probabilidad de quedar insatisfechos (Tema 2: CRM y Retención).
+En Olist cerca del 12,8 % de los clientes deja una reseña de 1 o 2 estrellas. Con este proyecto buscamos estimar ese riesgo en el momento en que se entrega el pedido, para que el área de CRM pueda contactar primero a los clientes con más probabilidad de quedar insatisfechos (Tema 2: CRM y Retención).
 
 Usamos el dataset [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Unimos sus 9 tablas (pedidos, reseñas, clientes, ítems, productos, categorías, vendedores, pagos y geolocalización) en una tabla a nivel de pedido con 95.823 registros y 34 variables.
 
@@ -24,11 +26,11 @@ Resultados en el conjunto de prueba (14.374 pedidos):
 
 | Modelo | PR-AUC | ROC-AUC | F1 | Precisión | Recall | Captura top 10 % |
 |---|---|---|---|---|---|---|
-| Regresión Logística | 0.440 | 0.765 | 0.457 | 0.496 | 0.424 | 40.6 % |
-| LightGBM | 0.480 | 0.774 | 0.476 | 0.515 | 0.443 | 42.5 % |
-| Red neuronal MLP (Keras) | 0.457 | 0.765 | 0.457 | 0.513 | 0.412 | 40.6 % |
+| Regresión Logística | 0,440 | 0,765 | 0,457 | 0,496 | 0,424 | 40,6 % |
+| LightGBM | 0,480 | 0,774 | 0,476 | 0,515 | 0,443 | 42,5 % |
+| Red neuronal MLP (Keras) | 0,457 | 0,765 | 0,457 | 0,513 | 0,412 | 40,6 % |
 
-LightGBM fue el mejor modelo. Su PR-AUC es 3.7 veces el de un modelo al azar (0.128), y si se contacta el 10 % de pedidos con mayor riesgo se encuentra el 42 % de los clientes insatisfechos. Las variables más importantes fueron los días de retraso, el número de ítems y los días reales de entrega.
+LightGBM fue el mejor modelo. Su PR-AUC es 3,7 veces el de un modelo al azar (0,128), y si se contacta el 10 % de pedidos con mayor riesgo se encuentra el 42 % de los clientes insatisfechos. Las variables más importantes fueron los días de retraso, el número de ítems y los días reales de entrega.
 
 ## Estructura del repositorio
 
